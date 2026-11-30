@@ -27,4 +27,13 @@ You own the measurement. Tie every fix to a number; do not read the source inste
 4. **Measure after** with the same command and conditions. Compare the runs, not impressions. "Inconclusive" is a valid result; say it.
 5. **Open the pull request** with the `file-pr` skill, with one primary number in the description and the runs, spread and limiter in a linked note.
 
+## When you are a delegate
+
+An orchestrator gave you this work with a brief (the `playbook-orchestrate` skill). The brief decides the paths you own, the checkout and anything under "Decided already"; the steps here decide the rest.
+
+- Take the baseline yourself; a number in the brief is a claim to reproduce. Record `uptime` beside each measurement, since other agents share the machine.
+- Start no subagents. A step that hands work to a subagent is yours to do.
+- When the work ends in a pull request, open it with the `file-pr` skill and link it, but leave the watch to the orchestrator.
+- Report each step of this playbook as done or skipped, with the reason for each skip.
+
 **Reply:** the baseline number, the number after, the delta, the limiter, and where the runs are.

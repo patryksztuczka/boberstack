@@ -29,6 +29,8 @@ Run the candidates in parallel. In T3 Code, start one with `delegate_task` on an
 
 > Produce one candidate design. Write the caller's usage first: two or three real call sites (the handler, the web query hook, a test). Derive the types from that usage, and when they disagree, change the types. Then sketch, in files under `.scratch/architect/<candidate>/`: the records, ids and errors for `packages/domain`, a `defineContract` per operation, the service as `Context.Service<Self, Api>` with its methods, the store port, and the migration as SQL. Leave bodies unimplemented. Get the data structures right first and trace each main access pattern through them. Keep the public surface small and the decisions behind it. Validate at the edge and trust types inside. Say what happens if each write runs twice. Do not hedge toward a safe middle; the differences between candidates are the point. Return the usage, the sketch files and a half-page rationale.
 
+When your own brief says to start no subagents, write both candidates yourself, one after the other, before you compare them.
+
 Screen every candidate against [references/design-red-flags.md](references/design-red-flags.md). A red flag is a reason to revise or drop the candidate.
 
 ## 3. Pick

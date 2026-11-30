@@ -14,4 +14,13 @@ You own the decision, not the code. The prototype is an instrument you throw awa
 5. **Look at it.** For a visual decision, open it in the host's preview or browser, screenshot each variant into `.scratch/evidence/` and drive the interaction. For a behaviour decision, log the timing or print the output. The observation is the test.
 6. **Recommend.** Present the variants, the tradeoffs and your pick. Hand the chosen direction to the `playbook-feature` skill, or to the `architect` skill when the open question is the code's shape.
 
+## When you are a delegate
+
+An orchestrator gave you this work with a brief (the `playbook-orchestrate` skill). The brief decides the paths you own, the checkout and anything under "Decided already"; the steps here decide the rest.
+
+- Step 1's decision comes from the brief. If the brief names none, stop and report instead of building.
+- Start no subagents. A step that hands work to a subagent is yours to do.
+- When the work ends in a pull request, open it with the `file-pr` skill and link it, but leave the watch to the orchestrator.
+- Report each step of this playbook as done or skipped, with the reason for each skip.
+
 **Reply:** the variants, the evidence (screenshots, or the observed output or timing), the tradeoffs, your recommendation and the scratch path. Say plainly that the prototype is throwaway.

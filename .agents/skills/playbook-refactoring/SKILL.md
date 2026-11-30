@@ -18,4 +18,13 @@ Open a todo list with the eight steps.
 7. **Keep it only if it reads better** (the `principle-minimize-reader-load` skill). If the diff does not cut layers or state somewhere, revert it.
 8. **Order the commits**: the subtraction, then the reshape, then any follow-up, each green on its own. Open the pull request with the `file-pr` skill.
 
+## When you are a delegate
+
+An orchestrator gave you this work with a brief (the `playbook-orchestrate` skill). The brief decides the paths you own, the checkout and anything under "Decided already"; the steps here decide the rest.
+
+- Pin the behaviour before you move anything, even when the brief calls the change mechanical.
+- Start no subagents. A step that hands work to a subagent is yours to do.
+- When the work ends in a pull request, open it with the `file-pr` skill and link it, but leave the watch to the orchestrator.
+- Report each step of this playbook as done or skipped, with the reason for each skip.
+
 **Reply:** the structure that changed, the pin you held it against, the proof that behaviour is unchanged, what got easier to read, and what you reverted. No new behaviour.
