@@ -1,0 +1,43 @@
+.agents/skills/playbook-orchestrate/SKILL.md
+  s_3af9c466e59044::t_865cc1a9dffc1b 1-43
+AGENTS.md
+  s_3af9c466e59044::t_ee2271d6162918 23
+.agents/skills/playbook-orchestrate/brief-template.md
+  s_3af9c466e59044::t_04282c6e47aeed 1-31
+.agents/skills/UPSTREAM.md
+  s_3af9c466e59044::t_689c338911f753 11
+.agents/skills/architect/SKILL.md
+  s_3af9c466e59044::t_150415f5d531c1 32-33
+.agents/skills/playbook-bug-fix/SKILL.md
+  s_3af9c466e59044::t_78e7febc9cf978 46-54
+.agents/skills/playbook-feature/SKILL.md
+  s_3af9c466e59044::t_be7aeda840bbf1 25-33
+.agents/skills/playbook-hillclimb/SKILL.md
+  s_3af9c466e59044::t_2aea06a8fb1b96 30-38
+.agents/skills/playbook-investigation/SKILL.md
+  s_3af9c466e59044::t_4851272700a805 25-32
+.agents/skills/playbook-perf-issue/SKILL.md
+  s_3af9c466e59044::t_4d1a2c8fc04359 30-38
+.agents/skills/playbook-prototype/SKILL.md
+  s_3af9c466e59044::t_026839c4750844 17-25
+.agents/skills/playbook-refactoring/SKILL.md
+  s_3af9c466e59044::t_aa2e2a697c1386 21-29
+.claude/skills/playbook-orchestrate
+  s_3af9c466e59044::t_79e248ad7f1b93 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "19a72e85e38e841c5dfa713483ef296002babeed",
+  "prompts": {},
+  "sessions": {
+    "s_3af9c466e59044": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2b160c75-d26f-48f2-aecd-170bcb25372d",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Patryk Sztuczka <patryk.sztuczka00@gmail.com>"
+    }
+  }
+}
