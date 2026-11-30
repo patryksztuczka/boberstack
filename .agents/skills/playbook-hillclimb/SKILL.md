@@ -27,4 +27,13 @@ The rule: one change, one measurement, keep or revert. Never stack untested chan
 7. **Stop** when the condition is met, or when the remaining ideas cost more than they would gain. Do not loosen the condition to meet it, and do not quit while cheap untried ideas remain. If you are stuck, say so instead of looping.
 8. **Open the pull request** with the `file-pr` skill, the kept commits in the order they landed.
 
+## When you are a delegate
+
+An orchestrator gave you this work with a brief (the `playbook-orchestrate` skill). The brief decides the paths you own, the checkout and anything under "Decided already"; the steps here decide the rest.
+
+- Make the attempts yourself, one at a time. The harness, the gate and `decisions.tsv` stay yours.
+- Start no subagents. A step that hands work to a subagent is yours to do.
+- When the work ends in a pull request, open it with the `file-pr` skill and link it, but leave the watch to the orchestrator.
+- Report each step of this playbook as done or skipped, with the reason for each skip.
+
 **Reply:** the metric and target, baseline to final with the percent change, attempts run (kept and reverted), each kept change in one line, the path to `decisions.tsv`, and the next idea you would try.

@@ -22,4 +22,12 @@ You own the answer. Investigations change no code and open no pull request.
 
 If the investigation leads to a change, stop and hand back: the change goes through the `playbook-bug-fix` or `playbook-feature` skill.
 
+## When you are a delegate
+
+An orchestrator gave you this work with a brief (the `playbook-orchestrate` skill). The brief decides the paths you own, the checkout and anything under "Decided already"; the steps here decide the rest.
+
+- Explore by reading yourself instead of spawning Explore subagents. Keep what the sources say apart from what you infer, as step 2 says.
+- Start no subagents. A step that hands work to a subagent is yours to do.
+- Report each step of this playbook as done or skipped, with the reason for each skip.
+
 **Reply:** the answer. For "are we sure?", give your real judgement with reasons, and say so when the premise of the question is wrong.

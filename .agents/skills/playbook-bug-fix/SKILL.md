@@ -43,4 +43,13 @@ When the bug has a cheap local test path, the failing test lands in a commit bef
 
 The `file-pr` skill.
 
+## When you are a delegate
+
+An orchestrator gave you this work with a brief (the `playbook-orchestrate` skill). The brief decides the paths you own, the checkout and anything under "Decided already"; the steps here decide the rest.
+
+- Reproduce the bug yourself even when the brief describes it. A description is not a repro.
+- Start no subagents. A step that hands work to a subagent is yours to do.
+- When the work ends in a pull request, open it with the `file-pr` skill and link it, but leave the watch to the orchestrator.
+- Report each step of this playbook as done or skipped, with the reason for each skip.
+
 **Reply:** what was broken, the root cause, the fix, and how you verified it, with the failing and then passing repro output pasted verbatim.

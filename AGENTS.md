@@ -20,7 +20,7 @@ When a project starts from this template, the `keep-or-cut` skill rewrites this 
 - No prose comments in code. A workaround for someone else's bug keeps a `VENDOR:` comment (root ADR 0004).
 - Add a lint rule before cleaning up a pattern by hand, so it cannot come back. When you are corrected for the same thing twice, use the `correct` skill.
 - A new version replaces the old one in the same change: no `V2`, no re-export kept for compatibility (the `principle-no-shims` skill).
-- Work by task type with the `playbook-*` skills: bug fix, feature, refactoring, investigation, prototype, perf issue, hillclimb.
+- Work by task type with the `playbook-*` skills: bug fix, feature, refactoring, investigation, prototype, perf issue, hillclimb. When you lead other agents, `playbook-orchestrate` gives each one a playbook and a brief; a delegate follows its playbook's "When you are a delegate" section.
 - The `principle-*` skills and `benchmark-checklist` do not load on their own. When a playbook, a skill or a review names one, read `.agents/skills/<name>/SKILL.md`.
 - Before Git: the `babysit-git` skill. Before a pull request: the `file-pr` skill. For prose: the `unslop` skill. To see a UI change working: the `verify-web` skill, and `verify-mobile` for the mobile app.
 

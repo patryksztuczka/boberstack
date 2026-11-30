@@ -22,4 +22,13 @@ Open a todo list with the eight steps.
 7. **Challenge a contested design.** When the shape was a close call, run the `code-review` skill on the branch before opening the pull request.
 8. **Open the pull request** with the `file-pr` skill. A user-facing feature also updates `docs/user/<feature>.md`.
 
+## When you are a delegate
+
+An orchestrator gave you this work with a brief (the `playbook-orchestrate` skill). The brief decides the paths you own, the checkout and anything under "Decided already"; the steps here decide the rest.
+
+- Steps 3 and 4 are the orchestrator's: the brief is the plan, and you are the delegate. Run step 2, the `architect` skill, unless the brief's "Decided already" fixes the shape; say which.
+- Start no subagents. A step that hands work to a subagent is yours to do.
+- When the work ends in a pull request, open it with the `file-pr` skill and link it, but leave the watch to the orchestrator.
+- Report each step of this playbook as done or skipped, with the reason for each skip.
+
 **Reply:** what you built, what you chose and why (a table when there were real alternatives), the step 3 plan, how you verified it, and the decisions still open.
