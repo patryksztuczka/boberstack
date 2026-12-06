@@ -18,7 +18,7 @@ Act as a guide, not a form. The owner may never have read this template. For eac
 ### What the project is
 
 - What they are building and who uses it.
-- The project name (lower-case kebab-case, such as `acme-shop`) and the package scope (such as `@acme`). Suggest both.
+- The project name (lower-case kebab-case of at most 20 characters, such as `acme-shop`; the Cloudflare host names its Alchemy state store after it, and Alchemy allows no more) and the package scope (such as `@acme`). Suggest both.
 
 ### Decide now or later
 

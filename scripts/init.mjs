@@ -14,7 +14,7 @@ const DEFAULT_SCOPE = "@starter";
 
 const DEFAULT_SERVICE_PREFIX = "starter";
 
-const NAME_PATTERN = /^[a-z0-9][a-z0-9-]*$/;
+const NAME_PATTERN = /^[a-z0-9](?:[a-z0-9-]{0,18}[a-z0-9])?$/;
 
 const SCOPE_PATTERN = /^@[a-z0-9][a-z0-9-]*$/;
 
@@ -58,7 +58,7 @@ const SKIPPED_FILES = new Set(["pnpm-lock.yaml", "scripts/init.mjs"]);
 
 const USAGE =
   "Usage: node scripts/init.mjs [--name <name>] [--scope <@scope>] [--dry-run]\n" +
-  "  --name   lower-case kebab-case project name, also the service-id prefix (e.g. acme-shop)\n" +
+  "  --name   lower-case kebab-case project name of at most 20 characters, also the service-id prefix (e.g. acme-shop)\n" +
   "  --scope  package scope replacing @starter (e.g. @acme)\n";
 
 const appIdPart = (name) => name.replaceAll("-", "");
@@ -93,7 +93,9 @@ function parseArguments(argv) {
   }
 
   if (options.name !== undefined && !NAME_PATTERN.test(options.name)) {
-    throw new Error(`--name must be lower-case kebab-case, got "${String(options.name)}"`);
+    throw new Error(
+      `--name must be lower-case kebab-case of at most 20 characters, got "${String(options.name)}"`,
+    );
   }
 
   if (options.scope !== undefined && !SCOPE_PATTERN.test(options.scope)) {

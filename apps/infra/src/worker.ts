@@ -54,6 +54,7 @@ const WorkerAuthLayer = Layer.unwrap(
 export default class Api extends Cloudflare.Worker<Api>()(
   "Api",
   Effect.map(Config.Port("DEV_API_PORT").pipe(Config.withDefault(1337)), (port) => ({
+    name: "boberstack",
     main: import.meta.url,
     compatibility: { flags: ["nodejs_compat"] },
     assets: {

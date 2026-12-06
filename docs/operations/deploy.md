@@ -16,7 +16,7 @@ DATABASE_URL=postgres://user:password@host:5432/app
 
 The container connects to that URL, so the host must be reachable from the Docker host. In CI, set `DATABASE_URL` as a secret instead. `pnpm env:check` with `APP_ENV=production` fails while it is missing.
 
-Alchemy keeps its state in the `alchemy_*` tables of the same database, so a deploy from your laptop and one from CI see the same resources.
+Alchemy keeps its state in the `alchemy_*` tables of the same database. The deploy scripts pass `--stage prod`, so a deploy from your laptop and one from CI see the same resources. Without `--stage`, Alchemy picks `live_${USER}`, which differs between machines.
 
 ### Choose the Docker host
 
@@ -53,7 +53,11 @@ Once per machine, add the provider to an Alchemy profile:
 pnpm --filter @boberstack/infra exec alchemy profile edit --add Cloudflare
 ```
 
-In CI, set `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` instead. Set `DATABASE_URL` as for the container. Then:
+In CI, set `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` instead. Set `DATABASE_URL` as for the container.
+
+Alchemy keeps the state of this stack on Cloudflare, in a Worker and its Durable Object that the first deploy creates. `Cloudflare.state({ name: "boberstack" })` in `apps/infra/cloudflare.run.ts` names the Worker `alchemy-state-store-` followed by the project name, so nobody takes it for a stray Worker. Deleting it loses the record of what the stack owns. If that happens, `alchemy deploy cloudflare.run.ts --stage prod --adopt` recreates the store and adopts the resources still there. The api Worker has the fixed name `boberstack`, so the deploy finds it; with Alchemy's default name, a random suffix kept only in the state, it would create a second Worker instead.
+
+Then:
 
 ```sh
 pnpm --filter @boberstack/infra run deploy:cloudflare
