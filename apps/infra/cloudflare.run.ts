@@ -8,7 +8,7 @@ const StateLayer = Layer.unwrap(
   Effect.gen(function* () {
     const dev = yield* Alchemy.ALCHEMY_DEV;
 
-    return dev ? Alchemy.localState() : Cloudflare.state();
+    return dev ? Alchemy.localState() : Cloudflare.state({ name: "boberstack" });
   }).pipe(Effect.orDie),
 );
 
